@@ -1,0 +1,69 @@
+{
+  "categories": [
+    "creative-writing",
+    "design",
+    "marketing",
+    "productivity",
+    "storytelling",
+    "technical",
+    "wellness"
+  ],
+  "prompts": [
+    {
+      "title": "Creative Story Generator",
+      "description": "Generate imaginative short stories with unique characters and compelling plots. Perfect for writers looking for inspiration or practicing creative writing skills.",
+      "tags": ["fiction", "narrative", "creative", "imagination"],
+      "category": "creative-writing",
+      "previewImageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800&auto=format&fit=crop"
+    },
+    {
+      "title": "Brand Voice Designer",
+      "description": "Define a unique brand voice and tone guidelines for consistent communication across all channels. Ideal for marketing teams and brand strategists.",
+      "tags": ["branding", "marketing", "voice", "strategy"],
+      "category": "marketing",
+      "previewImageUrl": "https://images.unsplash.com/photo-1558403194-611308249627?w=800&auto=format&fit=crop"
+    },
+    {
+      "title": "Code Review Assistant",
+      "description": "Get detailed code reviews with suggestions for improvements, best practices, and potential bugs. Great for developers at all skill levels.",
+      "tags": ["code", "review", "programming", "debugging"],
+      "category": "technical",
+      "previewImageUrl": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=800&auto=format&fit=crop"
+    },
+    {
+      "title": "Task Breakdown Architect",
+      "description": "Break down complex projects into manageable tasks with clear priorities and dependencies. Perfect for project managers and solo entrepreneurs.",
+      "tags": ["planning", "tasks", "organization", "workflow"],
+      "category": "productivity",
+      "previewImageUrl": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&auto=format&fit=crop"
+    },
+    {
+      "title": "UI Component Specification",
+      "description": "Create detailed specifications for UI components including behavior, states, accessibility requirements, and design tokens.",
+      "tags": ["ui", "design-system", "components", "ux"],
+      "category": "design",
+      "previewImageUrl": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&auto=format&fit=crop"
+    },
+    {
+      "title": "Character Development Workshop",
+      "description": "Develop rich, multidimensional characters with backstories, motivations, and personality traits for novels, games, or screenplays.",
+      "tags": ["characters", "narrative", "worldbuilding", "fiction"],
+      "category": "storytelling",
+      "previewImageUrl": "https://images.unsplash.com/photo-1513151233558-d860c5398176?w=800&auto=format&fit=crop"
+    },
+    {
+      "title": "Mindfulness Practice Guide",
+      "description": "Personalized mindfulness and meditation exercises tailored to your schedule and stress levels. Improve focus and reduce anxiety.",
+      "tags": ["meditation", "wellness", "mindfulness", "mental-health"],
+      "category": "wellness",
+      "previewImageUrl": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&auto=format&fit=crop"
+    },
+    {
+      "title": "Social Media Content Calendar",
+      "description": "Plan and schedule engaging social media content with optimal posting times and platform-specific strategies.",
+      "tags": ["social-media", "content", "planning", "engagement"],
+      "category": "marketing",
+      "previewImageUrl": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&auto=format&fit=crop"
+    }
+  ]
+}
